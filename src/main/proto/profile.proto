@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "com.squadup.grpc";
+option java_multiple_files = true;
+
+package profile;
+
+service ProfileService {
+  rpc InitializeProfile (CreateProfileRequest) returns (CreateProfileResponse);
+}
+
+message CreateProfileRequest {
+  string userId = 1;
+  string email = 2;
+  string name = 3;
+}
+
+message CreateProfileResponse {
+  bool success = 1;
+  string message = 2;
+}
