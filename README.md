@@ -1,0 +1,1 @@
+# squadup-common-proto
